@@ -13,11 +13,11 @@ This folder stores the routes the application will take in response to client re
 Loads the home controller (see controller section) and makes it so a client request to home loads the home page.
 ### [users.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/routes/users.js)
 Loads the users controllers and handles the client requests in regards to users such as: creating new users, upload resumes to the user profiles, and sign out once the user is done.
-###[/api/index.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/routes/api/index.js)
+### [/api/index.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/routes/api/index.js)
 Creates a new request router object that requires the version 1 (v1) information.
-###[/api/v1/index.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/routes/api/v1/index.js)
+### [/api/v1/index.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/routes/api/v1/index.js)
 Creates a new request router that requires user information.
-###[/api/v1/users.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/routes/api/v1/users.js)
+### [/api/v1/users.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/routes/api/v1/users.js)
 Loads the user controller and handles client requests, specifically for the v1 path.
 
 ## [models](https://github.com/CSCI510testerhw1/WolfJobs/tree/master/backend/models)
