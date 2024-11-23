@@ -64,7 +64,8 @@ Here is the main source of the functions utilized by the WolfJobs application. T
 For a more in-depth look at how these functions operate, check out our more detailed documentation of the API calls [here](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/frontend/docs/APIs.md).
 
 ## [config](https://github.com/CSCI510testerhw1/WolfJobs/tree/master/backend/config)
-###[mongoose.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/config/mongoose.js)
+
+### [mongoose.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/config/mongoose.js)
 Connects mongoose to the MongoDB database for WolfJobs.
 
 ### [passport-jwt-strategy.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/config/passport-jwt-strategy.js) 
