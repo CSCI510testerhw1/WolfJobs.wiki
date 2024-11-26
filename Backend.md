@@ -20,6 +20,9 @@ Creates a new request router that requires user information.
 ### [/api/v1/users.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/routes/api/v1/users.js)
 Loads the user controller and handles client requests, specifically for the v1 path.
 
+### [/api/v1/profiles.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/routes/api/v1/profiles.js)
+Defines the router which utilizes the new profile and recommendation implemenetations.
+
 ## [models](https://github.com/CSCI510testerhw1/WolfJobs/tree/master/backend/models)
 This folder contains JavaScript files defining the Mongoose schema for various components of WolfJobs (such as email, job, or application). You can find more information on Mongoose schema [here](https://mongoosejs.com/docs/guide.html)
 
@@ -28,6 +31,12 @@ Defines a Mongoose schema for a job application field.
 
 ### [authOtp.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/models/authOtp.js)
 Defines a Mongoose schema for a user session.
+
+### [education.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/models/education.js)
+Stores information about the applicant's educational history
+
+### [experience.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/models/experience.js)
+Stores information about the applicant's work history
 
 ### [email.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/models/email.js)
 Creates a transport to send email notification to the user
@@ -62,6 +71,9 @@ Stores the functions to retrieve and render various user-pages such as the user 
 ### [/api/v1/users_api.js](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/backend/controllers/api/v1/users_api.js)
 Here is the main source of the functions utilized by the WolfJobs application. The key to making it all happen. Here is where the functions to sign-in, sign-up, create or edit profiles, create or edit job applications or postings, and the verification for OTP take place. 
 For a more in-depth look at how these functions operate, check out our more detailed documentation of the API calls [here](https://github.com/CSCI510testerhw1/WolfJobs/blob/master/frontend/docs/APIs.md).
+
+### [/api/v1/profile_apis.js](https://github.com/CSCI510testerhw1/WolfJobs/tree/master/backend/controllers/api/v1)
+Here is the source of functions for the education, experience, and recommendation services. For each model of education and experience, both defined in the model folder, there are 4 methods to create, getAll, delete, and modify either the education or experience of a specific user. There is also a recommendCareer() function which feeds OpenAI with the input experience and education and gives career advice specifically tailored to the user.
 
 ## [config](https://github.com/CSCI510testerhw1/WolfJobs/tree/master/backend/config)
 
